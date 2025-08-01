@@ -1,0 +1,95 @@
+<!--
+    - @author      subha
+    - @email       subha@subha.com
+    - @link        https://www.subha.com
+    - @copyright   2024 subha
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honda NSX Type R - 3D Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#hero" class="nav-logo">NSX-R</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#specs">Specifications</a></li>
+                <li><a href="#booking">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div id="scene-container"></div>
+            <div class="hero-content">
+                <h1>Honda NSX Type R</h1>
+                <p>An immersive 3D experience of a legend.</p>
+            </div>
+            <div id="accelerator-zone">
+                <div id="accelerator-handle"></div>
+            </div>
+            <button id="reset-view">Reset View</button>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About the Legend</h2>
+            <p>The Honda NSX, marketed in North America as the Acura NSX, is a two-seat, mid-engine sports car manufactured by Honda. The Type R was a special edition model focused on delivering raw performance and an unfiltered driving experience. By eliminating sound deadening, audio systems, and other luxuries, Honda created a lighter, more track-focused machine that has become a legend among enthusiasts.</p>
+        </section>
+
+        <section id="specs" class="content-section">
+            <h2>Specifications</h2>
+            <table>
+                <tr>
+                    <th>Engine</th>
+                    <td>3.0L V6 (C30A)</td>
+                </tr>
+                <tr>
+                    <th>Power</th>
+                    <td>270 hp @ 7,300 rpm</td>
+                </tr>
+                <tr>
+                    <th>Torque</th>
+                    <td>210 lb-ft @ 5,400 rpm</td>
+                </tr>
+                <tr>
+                    <th>Weight</th>
+                    <td>1,230 kg (2,712 lb)</td>
+                </tr>
+                <tr>
+                    <th>0-60 mph</th>
+                    <td>4.9 seconds</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="booking" class="content-section">
+            <h2>Book a Test Drive</h2>
+            <form id="booking-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone Number">
+                <button type="submit">Submit Request</button>
+            </form>
+            <p id="form-status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Honda Experience. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

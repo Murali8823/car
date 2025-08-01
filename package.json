@@ -1,0 +1,14 @@
+{
+  "name": "3d-bike-viewer",
+  "version": "1.0.0",
+  "description": "An interactive 3D bike viewing website.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  },
+  "author": "subha",
+  "license": "ISC"
+}

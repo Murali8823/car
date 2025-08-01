@@ -1,0 +1,11 @@
+Model Information:
+* title:	Honda NSX Type R Hill Climb Concept
+* source:	https://sketchfab.com/3d-models/honda-nsx-type-r-hill-climb-concept-d10be78451fb4308b728507d50fb6056
+* author:	blakebella (https://sketchfab.com/blakebella)
+
+Model License:
+* license type:	CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions can not be distributed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Honda NSX Type R Hill Climb Concept" (https://sketchfab.com/3d-models/honda-nsx-type-r-hill-climb-concept-d10be78451fb4308b728507d50fb6056) by blakebella (https://sketchfab.com/blakebella) licensed under CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
